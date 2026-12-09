@@ -139,6 +139,17 @@ Main objections to C2:
   - This is a legitimate final answer: it would "solve" the problem negatively.
 - Hybrids are likely. E.g. C4 for T5 plus C2 for T1–T4: "the anthropic link is an illusion of necessity, but the coupling it points at is real and is what people tune into."
 
+## 5b. Revisions after lit review (same session)
+
+- **Prior art:** §2–3 is largely in Isaacs, Hawthorne & Russell 2022 (Phil Review 131(3)).
+  - All three rules confirm the multiverse on fine-tuned life.
+  - Closed-form Bayes factors: FNC [1−(1−pq)^n]/(pq); SIA n; SSA [1−(1−p)^n]/p.
+  - So the M/Gp tie under Λ_∃ is known. Don't claim it as new.
+- **D2 correction:** hard-steps rarity (Snyder-Beattie et al. 2021) reverses under SIA, where intelligence comes out common. So D2 is principle-dependent, not a neutral headwind for C1.
+  - Mills et al. 2025 (Sci Adv) dispute the existence of hard steps.
+- **Life-target dilemma** (`lit/fine_tuning_and_god.md`): G is confirmed only if it raises P(life). Accompanying G's (C2) get nothing under any rule. Made quantitative in note 002 §4.
+- **Saturation:** under FNC, a large-universe rival already makes "my data exist somewhere" near-certain. Existence then gives G no extra support. Candidate no-go for Q3.
+
 ## 6. Next steps from this note
 
 - Verify every [check] against sources. Merge with the lit notes.

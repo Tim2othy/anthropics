@@ -6,6 +6,7 @@
 - Paper format: Typst with `@local/preamble`? Audience: philosophers, rationalist community, general?
 - OK to install Lean 4 + Mathlib (elan; several GB) for W3?
 - Is a negative or deflationary result (C4) an acceptable outcome for you, or should effort favour the strongest positive case?
+- Q5: by "consciousness is weirder than thought," do you mean non-physical (contingent psychophysical laws), or "needs a narrow physical setup"? Note 002 §2 says these come apart sharply.
 
 ## Research questions
 

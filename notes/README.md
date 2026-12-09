@@ -9,4 +9,11 @@
 
 ## Original (`original/`)
 
-- `001_anthropic_fork.md`: Q1 = Kaplanian necessity; evidential vs constitutive T5; the SSA/SIA/FNC fork; discriminators D1–D3; candidates C1–C4.
+- `001_anthropic_fork.md`: Q1 = Kaplanian necessity; evidential vs constitutive T5; the SSA/SIA/FNC fork; discriminators D1–D3; candidates C1–C4. §5b revisions after lit review.
+- `002_consciousness_structure.md`: Q5. Selection screens off rarity; harmony dilemma; excess order → simplicity measure; Leibniz criterion; **K(obs) bridge**: T5 strength ≈ log(1/p_ft) − K(observer-predicate). C5 harmony G.
+
+## Debates (`debates/`)
+
+- `ssa_vs_sia/`: advocate docs plus judge's merged verdict (in progress).
+
+Lit, in progress: `lit/consciousness_and_anthropics.md` (psychophysical harmony, excess order, Leibniz/Solomonoff, consciousness reference classes).

@@ -32,6 +32,20 @@ Don't read everything. The notes will grow large.
 - **Thesis labels.** Use T1–T6, Q1–Q4, C1–C4 from `docs/problem.md` and `docs/status.md`. Add new labels there, not ad hoc.
 - **Don't overwrite** another session's original note to change its claims. Write a new numbered note that responds to it, and link back. Fixing typos and broken refs is fine.
 
+## Methods (from the user)
+
+- **Commit regularly** to save progress. Small commits are fine.
+- **Adversarial pairs plus a judge.**
+  - For a contested question (e.g. SSA vs SIA), spawn one advocate agent per side. Each writes its own doc.
+  - Then a judge agent compares them, decides what is better supported, and writes a merged, improved version.
+  - Keep all three docs. Put them in `notes/debates/<topic>/`.
+- **Don't get stuck on words.**
+  - Many disputes (e.g. Sleeping Beauty "1/2 vs 1/3") are partly about what "credence" or "probability" means.
+  - Split the term into explicit definitions (e.g. per-awakening betting rate, per-experiment betting rate, long-run frequency among awakenings, evidential support for world-hypotheses).
+  - Give the correct answer *for each definition*.
+  - Then ask which definition matters for *our* question (T5, Q5). Only a disagreement that survives this split counts as substantive.
+  - A table of definition × answer is often the result.
+
 ## Style (from the user, strict)
 
 - Repo text may become a paper. The user doesn't want AI phrasing or AI interpretations shaping their prose.

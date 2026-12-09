@@ -30,6 +30,11 @@ The user named T5 as the part needing work.
 - **Q2.** Under each serious theory of self-locating credence (SSA + reference classes, SIA, FNC, ADT/UDT, and others), which hypotheses about G get confirmed or disconfirmed by our existence and evidence?
 - **Q3.** Is there any G satisfying T1–T4 and T6 for which T5 comes out true and non-trivial? Or do we get a no-go result?
 - **Q4.** If T5 fails, what is left? E.g. T1–T4 standing on other grounds (phenomenology, biology, enactivism), with the anthropic link dropped.
+- **Q5 (user priority, added 2026-12-09).** What can we learn from the fact that our universe must be such as to allow *consciousness*?
+  - Q5a. Does it tell us how rare consciousness-permitting laws are? Or is that screened off by selection?
+  - Q5b. Does it suggest consciousness is "weirder" than thought, e.g. needs special laws, if only a narrow set of laws seems to permit it?
+  - Q5c. Does it imply the world has *much* or *little* structure? (Minimal structure needed for an observer vs the vast lawful order we see.)
+  - Q5d. Which theories of consciousness (functionalism, psychophysical laws, panpsychism, biological naturalism) does it favour or disfavour, and under which self-location principle?
 
 ## What counts as "solved"
 
