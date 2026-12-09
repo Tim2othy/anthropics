@@ -1,7 +1,7 @@
 # Instructions for AI agents working in this repo
 
 Long-running, multi-AI research project.
-Goal: a paper that settles a philosophical question about anthropics and a non-personal God.
+Goal: settle what anthropic reasoning can and cannot tell us about the big questions (why we exist, consciousness, God), with the source claim in `docs/problem.md` as the founding case. Output: limitation theorems, reductions, Lean proofs, and eventually papers.
 You are one of many sessions. Leave the repo better organised than you found it.
 
 ## Read first, in this order
