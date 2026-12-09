@@ -19,6 +19,10 @@ Prior-art check pending: `lit/consciousness_and_anthropics.md` (agent running). 
 
 ## 1. Q5a: rarity
 
+> **CORRECTION (judge, `debates/ssa_vs_sia/verdict.md` §6):** the "probability 1 under every μ" claim below is wrong as stated. In a *single-universe chance model*, our existence has likelihood μ under every rule (dead worlds have no observers), so existence *does* favour larger μ, by a factor μ/μ′. This is consistent with note 001's S0 result.
+> - Screening off holds only in a multiverse with N·μ ≫ 1 (under SSA / FNC).
+> - Corrected Q5a: single universe → existence confirms "consciousness-permitting laws are not too rare," under every rule. Big multiverse → screened off, except under SIA.
+
 - Let μ = the measure of consciousness-permitting law-sets in the space of possible laws.
 - For any hypothesis about μ: P(I observe C-permitting laws | μ, I observe anything) = 1.
   - So the bare fact gives a likelihood ratio of 1 for any μ vs μ′.
@@ -123,6 +127,26 @@ Make it quantitative with a description-length prior P(hypothesis) ∝ 2^(−K):
 - New framing for T6: **G = the measure** (Leibniz-style simplicity × richness).
   - Non-personal; selects simple observer-rich worlds.
   - Whether that deserves "God" goes to W7.
+
+## 5b. Prior-art check (from `lit/consciousness_and_anthropics.md`, same session)
+
+- §2 harmony:
+  - Cutter & Crummett, Oxford Studies in Phil. of Religion 11 (2025) is the main prior art.
+  - Saad (Synthese 2022) uses harmony to argue for panpsychism. Gómez-Torrente (Elenchos 2025) gives a selection explanation via an *epistemic* reference class, covering perceptual/volitional harmony only.
+  - Not new: "harmony is a datum." New-ish: the SSA/SIA framing, and the three-way reference-class split below.
+- **Gap G1/G2 (ours to fill):** split the reference class three ways:
+  - (r1) physical cognisers;
+  - (r2) any conscious subject;
+  - (r3) epistemically reliable conscious subjects.
+  - Under epiphenomenal-ish contingent psychophysical laws, selection is idle under r1, fails under r2, and works only for *epistemic* harmony under r3.
+  - Pleasure/pain (valence) harmony is untouched by selection under every class. That's the residue a C5 harmony-G would need. Next note should do this properly.
+- §3 Leibniz:
+  - **Gap G4: no one has derived Leibniz's criterion as simplicity prior × SIA.** Lane 2006 (Leibniz vs multiverse) is the closest.
+  - Standish predicts *minimal* worlds under a simplicity measure. Reconciling that with the observed vast order is also unaddressed (gap G10). This is directly our Q5c.
+  - Collins: universe tuned for *discoverability* beyond life needs. Relevant to excess order.
+- §4 K-bridge: no direct prior art found. Donahue's "specific demon" is the informal ancestor. Treat as plausibly new, pending a deeper check of the UDASSA / Hutter literature.
+- Li & Saad (Phil Studies 2022): panpsychism breaks the observer-selection half of ensemble explanations. That's prior art for the SSA advocate's Q5d claim.
+- **G3:** no paper asks whether SIA confirms liberal theories of consciousness. Lit agent's reading: under SIA the reference-class size cancels, so only my-evidence subjects matter. Compare the SIA advocate's opposite claim; the judge is checking.
 
 ## 6. Next
 

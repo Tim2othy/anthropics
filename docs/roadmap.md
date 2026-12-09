@@ -26,8 +26,8 @@ Workstreams. Pick one. Mark progress in `log.md`, not here, unless a workstream 
   - (b) SSA-broad sign flip;
   - (c) SIA dominance by observer count;
   - (d) the M / Gp tie under Λ_∃.
-- Lean 4 + Mathlib. Not installed yet: ask the user before installing (several GB).
-- Until then: precise statements in markdown plus Python checks in `formal/`.
+- Lean 4 + Mathlib installed (session 1). Project: `formal/AnthropicsFormal/`. Done: tilt identity, multiverse factor bounds, saturation, Brier minimiser, K-bridge.
+- Next: the targets in `notes/debates/ssa_vs_sia/verdict.md` §5.
 
 ## W4 Empirical discriminators D1–D3
 

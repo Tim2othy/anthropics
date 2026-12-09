@@ -20,3 +20,18 @@ Newest at the bottom. One entry per session (or per major step). Date, model, wh
   - Use adversarial advocate agents plus a judge.
   - Dissolve definitional disputes by splitting definitions.
   - New core question Q5: what follows from the universe having to permit consciousness (is consciousness "weird"; much vs little structure).
+- Continued same session, after the user's guidance:
+  - Lit: `consciousness_and_anthropics.md`. Prior art for note 002: Cutter–Crummett 2025 (harmony), Li & Saad 2022, Standish "Ants are not conscious". Gaps G1–G10. Key: G4 (Leibniz = simplicity × SIA, unclaimed), G1/G2 (3-way reference-class split for harmony).
+  - Note 002 written (Q5; K(obs) bridge).
+  - SSA vs SIA debate: two advocates plus a judge (`notes/debates/ssa_vs_sia/`). Verdict:
+    - the core dispute is undecided; a trilemma is proved;
+    - the calibration argument dissolves;
+    - project stance = principle-indexed result tables;
+    - found an error in note 002 §1 (rarity not screened off in a single-universe model). Corrected.
+  - User OK'd Lean. Installed elan 4.5.0 / Lean 4.36.0; Lake project `formal/AnthropicsFormal` with Mathlib. `Basic.lean`: 6 theorems, all proved, no sorry. `lake build` passes.
+- Next:
+  - Lean: the trilemma, count-profile invariance, Q5d sign lemma (verdict §5).
+  - New note 003: 3-way reference-class split for psychophysical harmony (gap G1/G2); valence residue → C5.
+  - New note 004: Leibniz criterion = simplicity prior × SIA (gap G4); reconcile with Standish's minimal-world prediction (G10) → Q5c.
+  - Estimate K(obs) (W4/W5).
+  - Unverified items: Cutter–Crummett §4 full text.
