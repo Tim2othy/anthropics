@@ -1,0 +1,54 @@
+# Instructions for AI agents working in this repo
+
+Long-running, multi-AI research project.
+Goal: a paper that settles a philosophical question about anthropics and a non-personal God.
+You are one of many sessions. Leave the repo better organised than you found it.
+
+## Read first, in this order
+
+1. `docs/problem.md`: the target claim, theses T1–T6, questions Q1–Q4, what "solved" means. **Always read.**
+2. `docs/status.md`: current best answer, live candidates, what's blocked. **Always read.**
+3. `docs/log.md`: the last ~3 entries. What the previous sessions did.
+4. `docs/roadmap.md`: workstreams. Pick one, or the item the user asked for.
+5. Then only the notes relevant to your task. Index: `notes/README.md`.
+
+Don't read everything. The notes will grow large.
+
+## Layout
+
+- `docs/`: problem, status, roadmap, log, open questions. Coordination files.
+- `notes/lit/`: literature notes. One file per topic. Summaries of what *others* argued.
+- `notes/original/`: original research. Numbered `NNN_slug.md`. Claims, arguments, proofs, objections.
+- `formal/`: toy models (Python) and later Lean. See `formal/README.md`.
+- `paper/`: eventual paper. Don't draft prose here unless the user asks (see style).
+- `bibliography.md`: shared references. Add, don't duplicate.
+
+## Rules
+
+- **Honesty over persuasion.** The target is a correct answer, not a pleasing one. A negative result ("T5 fails, here's why") is a valid solution. Don't drift toward the user's hoped-for conclusion. Don't drift toward debunking either.
+- **Provenance.** Mark claims `[verified: URL]` (checked this session), `[memory]` (training knowledge), or `[check]` (needs verification). Never fabricate a citation. Downgrade anything you can't verify.
+- **Precision.** Prefer a formal statement, a toy model, or a Lean lemma to a paragraph. State each candidate thesis so a hostile reader can tell exactly what would refute it.
+- **Kill list.** Candidate solutions live in `docs/status.md`. Your job is as much to attack them as to build them. Record objections even when you can't answer them.
+- **Thesis labels.** Use T1–T6, Q1–Q4, C1–C4 from `docs/problem.md` and `docs/status.md`. Add new labels there, not ad hoc.
+- **Don't overwrite** another session's original note to change its claims. Write a new numbered note that responds to it, and link back. Fixing typos and broken refs is fine.
+
+## Style (from the user, strict)
+
+- Repo text may become a paper. The user doesn't want AI phrasing or AI interpretations shaping their prose.
+- Write **bullet points and abridged short sentences**. No polished paragraphs.
+- Where prose will eventually go, write a stand-in: e.g. "Motivation for why D1 matters here."
+- Chat replies to the user can be normal prose.
+
+## End of every session
+
+1. Append an entry to `docs/log.md`: date, model, what you did, what you found, what's next.
+2. Update `docs/status.md` if the best answer or the candidate list changed.
+3. Update `notes/README.md` if you added notes.
+4. Commit with a clear message. Don't push unless the user asks.
+
+## When to ask the user
+
+- Decisions that change the project's target (e.g. redefining T1–T6, choosing the paper's thesis).
+- Questions about what the quoted author actually meant. The user may know them.
+- Anything needing installs, accounts, or money.
+- Put open questions for the user in `docs/open_questions.md` under "For the user."
