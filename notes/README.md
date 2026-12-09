@@ -11,7 +11,9 @@
 ## Original (`original/`)
 
 - `001_anthropic_fork.md`: Q1 = Kaplanian necessity; evidential vs constitutive T5; the SSA/SIA/FNC fork; discriminators D1–D3; candidates C1–C4. §5b revisions after lit review.
-- `002_consciousness_structure.md`: Q5. Selection screens off rarity; harmony dilemma; excess order → simplicity measure; Leibniz criterion; **K(obs) bridge**: T5 strength ≈ log(1/p_ft) − K(observer-predicate). C5 harmony G.
+- `002_consciousness_structure.md`: Q5. Selection screens off rarity; harmony dilemma; excess order → simplicity measure; Leibniz criterion; **K(obs) bridge**: T5 strength ≈ log(1/p_ft) − K(observer-predicate). C5 harmony G. §1 corrected.
+- `003_impossibility_theorems.md`: limitation theorems I1–I8 (mimic theorem, specific vs general God, aim-without-aimer, existence/measure regress, extension-only consciousness, infinite-measure dependence, self-undermining exclusion); sufficiency conditions S1–S5.
+- `004_telos_as_compression.md`: telos(L) = argmax_φ [I(L:φ) − K(φ)]. God question → compression question. Candidate teloi table (life, BH, CEP, discoverability). Research programme R1–R6.
 
 ## Debates (`debates/`)
 

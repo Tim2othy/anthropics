@@ -7,10 +7,11 @@ You are one of many sessions. Leave the repo better organised than you found it.
 ## Read first, in this order
 
 1. `docs/problem.md`: the target claim, theses T1–T6, questions Q1–Q4, what "solved" means. **Always read.**
-2. `docs/status.md`: current best answer, live candidates, what's blocked. **Always read.**
-3. `docs/log.md`: the last ~3 entries. What the previous sessions did.
-4. `docs/roadmap.md`: workstreams. Pick one, or the item the user asked for.
-5. Then only the notes relevant to your task. Index: `notes/README.md`.
+2. `docs/big_questions.md`: top-level frame (BQ0–BQ3), headline results. **Always read.**
+3. `docs/status.md`: current best answer, live candidates, what's blocked. **Always read.**
+4. `docs/log.md`: the last ~3 entries. What the previous sessions did.
+5. `docs/roadmap.md`: workstreams. Pick one, or the item the user asked for.
+6. Then only the notes relevant to your task. Index: `notes/README.md`.
 
 Don't read everything. The notes will grow large.
 
@@ -46,12 +47,17 @@ Don't read everything. The notes will grow large.
   - Then ask which definition matters for *our* question (T5, Q5). Only a disagreement that survives this split counts as substantive.
   - A table of definition × answer is often the result.
 
-## Style (from the user, strict)
+## Style (updated by user 2026-12-09, overrides earlier rule)
 
-- Repo text may become a paper. The user doesn't want AI phrasing or AI interpretations shaping their prose.
-- Write **bullet points and abridged short sentences**. No polished paragraphs.
-- Where prose will eventually go, write a stand-in: e.g. "Motivation for why D1 matters here."
-- Chat replies to the user can be normal prose.
+- Write for AI readers first. Optimise for precise, dense, easy-to-parse text. Don't polish for humans.
+- Bullets, formulas, tables, labelled claims (T*, Q*, C*, BQ*, I*) are preferred. Prose where it's clearer.
+- The earlier "bullets only so the user's prose isn't influenced" rule no longer applies to notes. If the user later asks for paper prose in `paper/`, ask them about style then.
+
+## Ambition (from user 2026-12-09)
+
+- Scope isn't "a small philosophy paper." Target the big questions: why do we exist, what is consciousness, does God exist (BQ1–BQ3 in `docs/big_questions.md`).
+- Priority outputs: **impossibility / limitation theorems** ("anthropics can never establish X because Y"), **sufficiency conditions** ("anthropics would settle X if we knew Y"), and **reductions** (big question → precise, in-principle-answerable question).
+- Be ambitious but honest. A sharp limitation theorem is a big result.
 
 ## End of every session
 
